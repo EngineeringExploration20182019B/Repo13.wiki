@@ -2,24 +2,25 @@
 2. Clients: Shop owners.
 3. Users: Above 18 years.
  
-QUESTIONS SUCH AS	THIS QUESTION HELPS THE DESIGNER AS
-1. What age group of people must use it?	Establish client’s objectives
-2. In which area do you want the machine to work?	
-3. If  in case you want it to be outdoor do you want it to run on solar or other fuels?	
-4. What is the average size of the wall?		
-5. What is the maximum thickness of the texture?	
-6. What is the time required for the paint to dry?	
-7. What number of textures do you want the machine to paint at a time?	
-8. What number of colours do you want to paint at a time?	
-9. Do you want removal of dust and moisture?	
-10. Do you want to carry it somewhere or do you want you fix it certain place?	Identify constraints
-11. How much do you want to spend on the machine?	
-12. How much area would you like the machine to occupy?	
-13. How much weight the machine should have?	
-14. What number of textures would you like the machine to have?	Establish functions
-15. Do you want the machine to have multiple colours? If yes how many colours?	
-16. Would you prefer for automatic refilling and timer for your machine?	
-17. Should there be any indications given by machine if it reaches certain height?	
+|QUESTIONS SUCH AS|	THIS QUESTION HELPS THE DESIGNER |
+|-------------|------------------|
+|1. What age group of people must use it?|	Establish client’s objectives|
+|2. In which area do you want the machine to work?|	          |
+|3. If  in case you want it to be outdoor do you want it to run on solar or other fuels?|	    |
+|4. What is the average size of the wall?|		|
+|5. What is the maximum thickness of the texture?|	   |
+|6. What is the time required for the paint to dry?|	              |
+|7. What number of textures do you want the machine to paint at a time?|                |	
+|8. What number of colours do you want to paint at a time?|	              |
+|9. Do you want removal of dust and moisture?|	
+|10. Do you want to carry it somewhere or do you want you fix it certain place?|	Identify constraints|
+|11. How much do you want to spend on the machine?|	          |
+|12. How much area would you like the machine to occupy?|	          |
+|13. How much weight the machine should have?|	
+|14. What number of textures would you like the machine to have?|	Establish functions|
+|15. Do you want the machine to have multiple colours? If yes how many colours?	|          |
+|16. Would you prefer for automatic refilling and timer for your machine?	|            |
+|17. Should there be any indications given by machine if it reaches certain height?|	            |
 
 Solutions:
 1.	Above 18 years. 
