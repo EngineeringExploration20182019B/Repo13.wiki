@@ -1,5 +1,10 @@
 # GATHERING PERTINENT INFORMATION
 
+## NEED STATEMENT
+
+Apartment builder AB is looking for artists for wall painting . But, artists are rare to find and with few artists he 
+may not be able to meet the deadlines. He is looking for alternatives.
+
 ## EXISTING SOLUTIONS TO THE PROBLEM.
 
 1. We have a professional interior texture sprayer. It will spray drywall textures that include orange peel and all types of knockdown textures. It is an innovative system that automatically starts pump and compressor when gun trigger is pulled and it shuts off when released. It provides a soft -start that eliminates the extra material blast that accompanies machine with a constant run pump.
