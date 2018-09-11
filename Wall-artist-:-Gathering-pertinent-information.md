@@ -43,12 +43,12 @@ may not be able to meet the deadlines. He is looking for alternatives.
 ### TABLE OF INFORMATION COLLECTED BY VARIOUS SOURCES:
 
 |Sl.no|components|Mechanism/working principle involved|Links|
-| |electronics|Mechanical| | |
-
-
-
-
-
+|------|-------|-------------|-------------|
+|   |Electronics..Mechanical|  |   |
+|1|DC motor..Wheel|Rotating|1|
+|2|Battery..Sprocket|Turning|1| 
+|3|Sensors..Spray gun|Spraying|1|
+|4|Robotic arm..frame stand|With stand|1|
 
 ### DIRECT SOLUTIONS
 1. As  soon as the paint is sprayed it should complete painting automatically.
