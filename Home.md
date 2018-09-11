@@ -22,7 +22,7 @@
 |16. Would you prefer for automatic refilling and timer for your machine?	|            |
 |17. Should there be any indications given by machine if it reaches certain height?|	            |
 
-Solutions:
+ ## Solutions:
 1.	Above 18 years. 
 2.	Both indoor and outdoor
 3.	Yes
@@ -40,7 +40,7 @@ Solutions:
 15.	No 
 16.	Yes
 17.	Yes
-Obtain the information through basic survey and customer interaction and arrive at requirements
+ ## Obtain the information through basic survey and customer interaction and arrive at requirements
 
 |OBSERVATION AND FROM LITERATURE SURVEY|REQUIREMENT|
 |-----------------|---------------------|
@@ -49,9 +49,9 @@ Obtain the information through basic survey and customer interaction and arrive 
 |3. Source for working of machine|Battery,electricity,solar,DC Motor|                                                      
 |4. Average size of the wall | Between 16 sq.feets|
 
-1.1	IDENTIFY CLIENT’S OBJECTIVES
+1.1# 	IDENTIFY CLIENT’S OBJECTIVES
 
-SL. NO	OBJECTIVES
+## SL. NO	OBJECTIVES
 1.	Above 18 years.
 2.	Indoor and outdoor.
 3.	Yes
@@ -61,7 +61,7 @@ SL. NO	OBJECTIVES
 7.	One at a time
 8.	No
 
-1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
+1.2  # PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
 |OBJECTIVES|SAFETY|AREA|SOURCE|AVG SIZE OF THE WALL|CURING PERIOD|TEXTURES|COLOURS|DUST AND MOISTURE|SCORE|
 |----------|------|----|------|--------------------|-------------|--------|-------|-----------------|-----|
@@ -74,7 +74,7 @@ SL. NO	OBJECTIVES
 |Colours|	0|	0|	0|	0|	0|	0|	*|	1|	1|
 |Dust and moisture|	0|	0|	0|	0|	0|	0|	0|	*|	0|
 
-Rank the objectives in order of decreasing value of importance and the list is 
+## Rank the objectives in order of decreasing value of importance and the list is 
 1.	Above 18 years. 
 2.	Both indoor and outdoor
 3.	Yes
@@ -89,7 +89,7 @@ Based on the information gathered through interaction with client, initial surve
 
 Problem definition version 1.1: Designing a wall painting machine which must be safe, should be able to work both under indoor and outdoor circumstances , should be able to work both on solar and other fuels and must cover the size of the wall between 16 sq.feet . The thickness of the texture should be 2.5mm and the curing period should not exceed 3hrs. It should paint one colour with one texture at a time and no need of any additional feature like removing the moisture.
 
-1.3 IDENTIFY THE CONSTRAINTS
+1.3  # IDENTIFY THE CONSTRAINTS
 1. Portability.
 2. Cost efficient.
 3. Must occupy less area.
@@ -97,11 +97,11 @@ Problem definition version 1.1: Designing a wall painting machine which must be 
 
 Problem definition version 1.2: :  Designing a wall painting machine which must be safe, should be able to work both under indoor and outdoor circumstances , should be able to work both on solar and other fuels and must cover the size of the wall between 16 sq.feet . The thickness of the texture should be 2.5mm and the curing period should not exceed 3hrs. It should paint one colour with one texture at a time and no need of any additional feature like removing the moisture. Which should be portable, cost efficient, must be light weight below 10kg to carry and should occupy less space of 1 sq.feet.
 
-1.3 ESTABLISH FUNCTIONS
+# 1.3 ESTABLISH FUNCTIONS
 1.  Two textures 
 2. Yes, three 
 3. Yes 
 4. Yes
 
-Problem definition version 1.3: : Designing a wall painting machine which must be safe, should be able to work both under indoor and outdoor circumstances , should be able to work both on solar and other fuels and must cover the size of the wall between 16 sq. feet . The thickness of the texture should be 2.5mm and the curing period should not exceed 3hrs. It should paint one colour with one texture at a time and no need of any removal of moisture. Which should be portable, cost efficient, must be light weight below 10kg to carry and should occupy less space of 1 sq. Feet. It should have facility of two textures in the machine and must provide the facility of three colours with automatic timing and refilling feature and also with  an extra feature of indication of height of 4 feet.
+ Problem definition version 1.3: : Designing a wall painting machine which must be safe, should be able to work both under indoor and outdoor circumstances , should be able to work both on solar and other fuels and must cover the size of the wall between 16 sq. feet . The thickness of the texture should be 2.5mm and the curing period should not exceed 3hrs. It should paint one colour with one texture at a time and no need of any removal of moisture. Which should be portable, cost efficient, must be light weight below 10kg to carry and should occupy less space of 1 sq. Feet. It should have facility of two textures in the machine and must provide the facility of three colours with automatic timing and refilling feature and also with  an extra feature of indication of height of 4 feet.
 
