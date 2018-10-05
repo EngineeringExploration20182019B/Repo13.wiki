@@ -1,4 +1,4 @@
- 1. Designers: Abhishek Gornale ,Rutik Halimani , Eshaan Kamat ,Mahesh Devanganath.
+ 1. Designers: Abhishek Gornale ,Rutik Halimani , Eshaan Kamat ,Mahesh Devangamath.
 2. Clients: Shop owners.
 3. Users: Above 18 years.
  
