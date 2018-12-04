@@ -15,7 +15,7 @@
 ![screenshot 3](https://user-images.githubusercontent.com/42736488/49461651-2a75c700-f81a-11e8-8fb4-3070d5bb9530.png)
 
 
-## clustering associated functions and sub functions into module chunks: 
+## Clustering associated functions and sub functions into module chunks: 
 
 
 ![screenshot 2](https://user-images.githubusercontent.com/42736488/49461711-5d1fbf80-f81a-11e8-8c32-c6787b5bca28.png)
