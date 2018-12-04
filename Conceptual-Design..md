@@ -8,6 +8,7 @@
 |Use Cases |Sub functions list|
 |-------------|--------------| 
 |1.Selecting texture| User need to select the texture and insert it into the machine|
-|2.Roller Dipping   | Automatically roller dipping into the paint container|
+|2.Roller Dipping   | Automatically roller dipping into the paint container| 
 |3.Painting  |Roller needs to paint the wall automatically|
-                    
+ 
+Task 2.4:List the inputs ,outputs of the subsystem and represent black box model                     
