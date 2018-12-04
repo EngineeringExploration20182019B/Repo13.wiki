@@ -11,4 +11,11 @@
 |- Score|3|0|1|  |
 |Total|1|7|3|  | 
 ## Creation of functional structure:
+
+![screenshot 3](https://user-images.githubusercontent.com/42736488/49461651-2a75c700-f81a-11e8-8fb4-3070d5bb9530.png)
+
+
+
+
+
  
