@@ -16,5 +16,5 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 |Inputs | Outputs |
 |----------|-----------|
 |1.Data    | process initialization|
-|2.Electricity| arms movement   |
+|2.Electricity| Arms movement   |
 |3.Painting material|Painting the wall|                 
