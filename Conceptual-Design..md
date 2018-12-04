@@ -7,5 +7,7 @@
 ## Task 2.3:Functional Structure
 |Use Cases |Sub functions list|
 |-------------|--------------| 
-|1.Selecting texture| User need to select the texture|
-                     
+|1.Selecting texture| User need to select the texture and insert it into the machine|
+|2.Roller Dipping   | Automatically roller dipping into the paint container|
+|3.Painting  |Roller needs to paint the wall automatically|
+                    
