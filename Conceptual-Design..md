@@ -3,3 +3,9 @@
 
 ## Task 2.2:Write Use case diagram to represent the above system.
 ![img_20181204_131215352](https://user-images.githubusercontent.com/42513584/49429748-4c962780-f7cf-11e8-8b45-06be84698ad8.jpg)
+
+## Task 2.3:Functional Structure
+|Use Cases |Sub functions list|
+|-------------|--------------| 
+|1.Selecting texture| User need to select the texture|
+                     
