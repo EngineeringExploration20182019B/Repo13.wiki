@@ -20,4 +20,6 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 |3.Painting material|Painting the wall|
 
 ![img_20181204_193623](https://user-images.githubusercontent.com/42513584/49447257-0f945a00-f7fc-11e8-90ff-1f8c16f6f4f0.jpg)
+
+Task 2.5:Write the glass box representation of the above system
                  
