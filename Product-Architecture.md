@@ -15,7 +15,7 @@
 ![screenshot 3](https://user-images.githubusercontent.com/42736488/49461651-2a75c700-f81a-11e8-8fb4-3070d5bb9530.png)
 
 
-
+## clustering associated functions and sub functions into module chunks: 
 
 
 ![screenshot 2](https://user-images.githubusercontent.com/42736488/49461711-5d1fbf80-f81a-11e8-8c32-c6787b5bca28.png)
@@ -29,7 +29,7 @@
 
 
 
-
+Geometric Layout:
 
 ![screenshot 4](https://user-images.githubusercontent.com/42736488/49461766-82143280-f81a-11e8-8a57-1730e73df996.png)
 
@@ -39,7 +39,7 @@
 ![screenshot 7](https://user-images.githubusercontent.com/42736488/49461999-0666b580-f81b-11e8-83ca-f421e1aece59.png)
 
 
-
+## Component Hierarchy
 
 
 
