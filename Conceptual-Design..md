@@ -9,8 +9,6 @@
 |-------------|--------------| 
 |1.Selecting texture| User need to select the texture and insert it into the machine|
 |2.Roller Dipping   | Automatically roller dipping into the paint container| 
-
-
 |3.Painting  |Roller needs to paint the wall automatically|
  
 Task 2.4:List the inputs ,outputs of the subsystem and represent black box model 
@@ -30,6 +28,12 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 
 ## Task 2.6 :Complete the morphological chart by exploring the other alternative means of achieving the subfunctions (You are allowed to use internet to explore means)
 
+|Functions  | Mean1 | Mean2 | Mean3 | mean4 |
+|-------------|----------|-----------|-----------|-----------|
+|1.Painting Methods|Roller| Sprayer| Stencils | Brush |
+|2.Mechanism    | 2 Bar  | 4 Bar | Chain Sprocket | Rack and pinion|
+|3.User Interface | Bluetooth | Keypad | Touch screen |     |
+|4.  
 
 
                  
