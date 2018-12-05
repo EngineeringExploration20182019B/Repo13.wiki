@@ -32,7 +32,7 @@
 7.	Only one
 8.	One 
 9.	No
-10.	Yes 
+10.	Yes ,it needs to be portable
 11.	Rs 4000/-  
 12.	1 sq.feet
 13.	 Between 7-10 kg
