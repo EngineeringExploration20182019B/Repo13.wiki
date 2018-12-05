@@ -1,5 +1,5 @@
  1. Designers: Abhishek Gornale ,Rutik Halimani , Eshaan Kamat ,Mahesh Devangamath.
-2. Clients: Shop owners.
+2. Clients: Painting Contactors.
 3. Users: Above 18 years.
  
 |QUESTIONS SUCH AS|	THIS QUESTION HELPS THE DESIGNER |
