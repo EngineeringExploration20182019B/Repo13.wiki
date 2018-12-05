@@ -46,6 +46,7 @@ Task 2.7 : In the above table draw the selection path showing the concepts Draw 
 
 ## Concept 2:
 
+![img_20181204_183225](https://user-images.githubusercontent.com/42513584/49493127-dbaf4800-f880-11e8-9d22-1ce2cd4240f3.jpg)
 
 
 ## Concept 3:
