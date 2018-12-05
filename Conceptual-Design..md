@@ -41,4 +41,5 @@ Task 2.7 : In the above table draw the selection path showing the concepts Draw 
 ## Concept 1:
 
 
+
                  
