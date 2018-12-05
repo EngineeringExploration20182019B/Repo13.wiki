@@ -32,7 +32,7 @@
 ## Geometric Layout:
 
 
-
+![img_20181205_101357](https://user-images.githubusercontent.com/42513584/49506093-322d7e00-f8a3-11e8-8d69-8687f1f17128.jpg)
 
 
 
