@@ -25,7 +25,7 @@
  ## Solutions:
 1.	Above 18 years. 
 2.	Both indoor and outdoor
-3.	Yes
+3.	Yes,either on solar or petroleum fuels
 4.	16  sq.feet
 5.	Approximately 2.5mm
 6.	2-3 hrs
