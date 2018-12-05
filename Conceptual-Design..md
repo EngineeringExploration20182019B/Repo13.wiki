@@ -9,6 +9,8 @@
 |-------------|--------------| 
 |1.Selecting texture| User need to select the texture and insert it into the machine|
 |2.Roller Dipping   | Automatically roller dipping into the paint container| 
+
+
 |3.Painting  |Roller needs to paint the wall automatically|
  
 Task 2.4:List the inputs ,outputs of the subsystem and represent black box model 
@@ -22,4 +24,7 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 ![img_20181204_193623](https://user-images.githubusercontent.com/42513584/49447257-0f945a00-f7fc-11e8-90ff-1f8c16f6f4f0.jpg)
 
 ## Task 2.5:Write the glass box representation of the above system.
+
+![screenshot 2](https://user-images.githubusercontent.com/42513584/49486900-3e471a80-f866-11e8-826a-c430ab6322e9.png)
+
                  
