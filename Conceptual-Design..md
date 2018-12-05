@@ -36,6 +36,8 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 |4.Movement | Wheels | Track System | Conveyor | Pulley |
 
 
-Task 2.7 : In the above table draw the selection path showing the concepts Draw the 4 conceptual models below
+Task 2.7 : In the above table draw the selection path showing the concepts Draw the 4 conceptual models below.
+
+## Concept 1:
 
                  
