@@ -56,7 +56,10 @@ Task 2.7 : In the above table draw the selection path showing the concepts Draw 
 
 ## Concept 4:
 
+![img_20181205_101621](https://user-images.githubusercontent.com/42513584/49493263-845da780-f881-11e8-9384-84d54c1837e4.jpg)
 
+
+## Concept 1 is finally selected for course project. 
 
 
 
