@@ -35,4 +35,7 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 |3.User Interface | Bluetooth | Keypad | Touch screen |     |
 |4.Movement | Wheels | Track System | Conveyor | Pulley |
 
+
+Task 2.7 : In the above table draw the selection path showing the concepts Draw the 4 conceptual models below
+
                  
