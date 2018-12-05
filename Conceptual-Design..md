@@ -27,4 +27,7 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 
 ![screenshot 2](https://user-images.githubusercontent.com/42513584/49486900-3e471a80-f866-11e8-826a-c430ab6322e9.png)
 
+
+## Task 2.6 :Complete the morphological chart by exploring the other alternative means of achieving the subfunctions (You are allowed to use internet to explore means)
+
                  
