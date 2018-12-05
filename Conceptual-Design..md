@@ -31,7 +31,7 @@ Task 2.4:List the inputs ,outputs of the subsystem and represent black box model
 |Functions  | Mean1 | Mean2 | Mean3 | mean4 |
 |-------------|----------|-----------|-----------|-----------|
 |1.Painting Methods|Roller| Sprayer| Stencils | Brush |
-|2.Mechanism    | 2 Bar  | 4 Bar | Chain Sprocket | Rack and pinion|
+|2.Mechanism    | 2 Bar  | 4 Bar | Spring| Hydraulics|
 |3.User Interface | Bluetooth | Keypad | Touch screen |     |
 |4.Movement | Wheels | Track System | Conveyor | Pulley |
 
